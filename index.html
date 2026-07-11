@@ -1,33 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weather API Fetcher</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather API Fetcher</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <div class="weather-container">
-        <h2>Weather API Fetcher</h2>
-        <div class="search-box">
-            <input type="text" id="city-input" placeholder="Enter city name...">
-            <button id="search-btn">Search</button>
-        </div>
-        
-        <div id="weather-info" class="weather-info hidden">
-            <h3 id="city-name">City Name</h3>
-            <p id="description">Weather condition</p>
-            <div class="temp-display">
-                <span id="temperature">--</span>°C
-            </div>
-            <div class="details">
-                <p>Humidity: <span id="humidity">--</span>%</p>
-                <p>Wind: <span id="wind">--</span> m/s</p>
-            </div>
-        </div>
-        <p id="error-msg" class="error hidden"></p>
+  <main class="weather-container">
+    <h1>Weather API Fetcher</h1>
+
+    <div class="search-box">
+      <input type="text" id="city-input" placeholder="Enter city name..." autocomplete="off" />
+      <button id="search-btn" type="button">Search</button>
     </div>
 
-    <script src="app.js"></script>
+    <section id="weather-info" class="weather-info hidden" aria-live="polite">
+      <h2 id="city-name">City Name</h2>
+      <p id="description">Weather condition</p>
+      <div class="temp-display">
+        <span id="temperature">--</span>
+        <span>°C</span>
+      </div>
+      <div class="details">
+        <p>Humidity: <span id="humidity">--</span>%</p>
+        <p>Wind: <span id="wind">--</span> m/s</p>
+      </div>
+    </section>
+
+    <p id="error-msg" class="error hidden"></p>
+  </main>
+
+  <script src="app.js"></script>
 </body>
 </html>
